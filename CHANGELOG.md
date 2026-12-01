@@ -1578,3 +1578,29 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 ## v1.88.4
 
 **The Thanksgiving pill works.** On Thanksgiving the pill above the clock now wiggles and opens the card maker in every Home layout, including the clock that matches your desktop, where it used to be only a label. A holiday pack that arrives while Meridian is open, at midnight or just after launch, now shows at once instead of after a restart.
+
+## v1.89.0
+
+**More than one calendar.** Keep up to 15 calendars, such as Personal, Work or a team, each with its own name and colour, in the Calendar sidebar. Every session, reminder, task and test belongs to one, a task's or a test's sessions with it. Tick calendars on and off to choose what Calendar, Weekly and the day list show. With several shown, sessions take their calendar's colour and keep their own as a thin strip. Hidden calendars still ring.
+
+**Sol knows your calendars.** With more than one calendar, Sol asks which one something goes in when you did not say. Ask it to move a session, a whole repeat, a weekly session, a letter rotation with every day it wrote, a reminder, a task or a test to another calendar, and it shows a card for it.
+
+**Export your schedule.** Actions, Export in Calendar and Weekly saves a month, a week or a day as a PDF or an SVG. Each is shown as the file it makes, you step through the months, weeks or days, and you choose which calendars go in.
+
+**Sessions drawn like Weekly.** Sessions in the Calendar month, in exports and in the previews of Sol's changes now look like Weekly's: a wash of their colour, a strip down the left and the words in plain ink, with the repeat icon kept.
+
+**Your morning check-in, your order.** In Settings, drag the parts of the morning check-in into the order you want, remove the ones you do not, and add them back from the list. Each part says under its name what it is for. Email and the news have their own places in the order.
+
+**Skip the next one.** A repeating reminder can skip just its next time. Press Skip next again to take it back.
+
+**Sol hears only you.** With Only my voice on, Sol judges every stretch of speech before it is written down: your words are transcribed, anyone else's are not, and someone else talking can no longer interrupt Sol, talk to it or wake it with Hey Sol. Read five short sentences in Settings, Only my voice, Learn my voice, and it knows your voice better from the start; it keeps learning as you talk. When you and someone else talk at once, your words still get through.
+
+**Faster answers by voice.** A question is sent as soon as you finish it, not seconds later. From the second question on, the microphone stays open while Sol thinks, so if you were only pausing, carry on talking: the question is taken back and sent again whole.
+
+**Cut in more reliably.** Interrupting Sol works with a few words, and the turn is no longer thrown away afterwards. Right after someone else spoke over Sol, you can cut in at once. Ask Sol to go on after you interrupted it and it picks up at the start of the sentence it was in.
+
+**A steadier chat.** While Sol is writing, scrolling up stays where you put it and scrolling to the bottom follows the answer again, with no shaking either way. The AI provider shown in the chat and in Settings, AI now always match.
+
+**Holiday Season.** The December season before Christmas Eve is called Holiday Season, and a holiday that falls inside it names the day on the pill. The North Star is redrawn: eight points, the longest pointing down, in a soft glow with no ring around it.
+
+**Small things.** The Timezone button on Home reads Clocks until you add one. Home's top buttons no longer swell when clicked. Reminders that repeat monthly keep their day, a deleted task takes all its sessions with it, and a repeating session alerts every day it comes round.

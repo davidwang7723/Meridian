@@ -1604,3 +1604,27 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Holiday Season.** The December season before Christmas Eve is called Holiday Season, and a holiday that falls inside it names the day on the pill. The North Star is redrawn: eight points, the longest pointing down, in a soft glow with no ring around it.
 
 **Small things.** The Timezone button on Home reads Clocks until you add one. Home's top buttons no longer swell when clicked. Reminders that repeat monthly keep their day, a deleted task takes all its sessions with it, and a repeating session alerts every day it comes round.
+
+## v1.90.0
+
+**Sol works on its own.** Tell Sol "quiz me at a random time this afternoon" or "before each Biology session, tell me what I got wrong" and it makes a Plan. A Plan runs once, every day, every so often, at a random moment in a window, or when something happens: a session starting or ending, a reminder ringing, a test coming up, a task due, the morning, bedtime, coming back to the Mac, Meridian opening or a focus session ending. A run carries on the chat it was made in, with all of Sol's commands, and its questions answer back into that chat. Settings, AI, Plans shows each plan's trigger, its next run and what its last runs did, with Run now.
+
+**Sol remembers what you ask it to.** Say "remember" and Sol keeps it, and every new chat knows it without being told again. Sol keeps nothing else by itself, except the way through a site after you showed it where to click. See, change, remove or add notes in Settings, AI, Sol's memory.
+
+**Questions come back at a better time.** Skip something in Sol's ask window and it comes back once, at a time that suits it, such as the evening before, or days before a big exam. Skip it again and it is gone. Tell Sol when to ask instead, like "Wednesday night", and it asks then.
+
+**Plan a test or a task in one window.** The planning window now holds the plan itself: when it is due, the units, the review or work time, a reminder, and each day's sessions, which you drag, lengthen or remove. Sol changes it as you talk, and Done planning makes exactly what it shows. Due and Remind me open Meridian's own calendar and clock. The # button lists commands to pick from. Sol can also ask you again later, such as two days before the test, and a review you missed offers to ask again.
+
+**Boards.** Sol can lay a plan out as a board you edit, in the planning window or the chat: pick the days, times and lengths, and the sessions, reminders and tasks it makes follow them. A medicine board sets its doses from how many times a day you take it.
+
+**Sol waits for you to finish.** Your words, pitch and breath tell Sol a pause from the end of what you are saying: an unfinished sentence, "um" or "let me think" waits, a question is answered at once. Sol gets its answer ready during your pause, so it answers sooner, and learns how long you usually pause. While it waits out a long pause, the wave breathes. Answers are spoken to the end, English writes times as times, and cutting in is faster.
+
+**A quieter morning check-in.** Stopping the wake up alarm no longer reads the check-in out at once. It gets it ready and offers one silent banner; Open shows the text, with Play. It closes at the last word, and by itself at noon if never opened. Type under the list in Settings and Return adds your own part. Ask Sol to play it, read it or change its order.
+
+**Calendars, continued.** Sol makes calendars and renames or recolours them. Any calendar can be deleted, after a confirmation, and its things move to the main one. With two or more shown, every list puts a session on its calendar's colour, Daily included. Every session card has a calendar picker, hidden calendars stay hidden in month squares, and hovering a reminder in Calendar shows all of it.
+
+**Calmer screens.** Daily shows what is on now, with the time left and what is next, beside the day as a timeline. The Calendar sidebar sits on cards, and a finished test or task ticks, then fades. Pomodoro setup, the ask and planning windows and Settings are quieter.
+
+**Lighter on your battery.** Desktop snow costs much less. Office talk no longer opens voice mode as "Hey Sol", and voice mode closes after a minute with nothing said. The clock's shadow is worked out only when something changes.
+
+**Small things.** Floating windows answer and drag from the first click. Sol's result lines no longer start with emoji. A changed card replaces the one still waiting. Ask forms work again. With Bypass on, Sol's changes are made at once. Session help banners go after the banner time.

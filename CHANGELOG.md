@@ -1650,3 +1650,11 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Morning check-in at once.** It is written ahead from 4 AM and opens instantly, and if it could not be written the card says why.
 
 **Small things.** A Plan's steps wrap onto new lines as you type instead of scrolling sideways. Stop in Sol's chat stays stopped until your next message. Choosing the same wallpaper photo again keeps one picture. Sol finds a language however you name it. A signed out Claude Code names the command that signs it in. White text over a wallpaper is full white.
+
+## v1.91.1
+
+**The wake up alarm rings until you stop it.** It no longer goes quiet after 15 minutes: it rings until you press Stop or Snooze. While any alarm rings the screen stays on, so it never rings to a dark screen, and the alarm card shows the time it rang, not the time you looked.
+
+**The wake up alarm keeps its own sound.** Changing the wake up time, yourself or through Sol, no longer changes how loud it rings. Its sound changes only in Settings, or when you ask Sol how loud it should ring, and setting it there no longer changes the sound new alarms start with.
+
+**Hey Sol, harder for others to set off.** When only a fraction of a second of what Hey Sol heard was loud, the voice is judged on all of it, and other people's voices open it far less often.

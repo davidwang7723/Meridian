@@ -1628,3 +1628,25 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Lighter on your battery.** Desktop snow costs much less. Office talk no longer opens voice mode as "Hey Sol", and voice mode closes after a minute with nothing said. The clock's shadow is worked out only when something changes.
 
 **Small things.** Floating windows answer and drag from the first click. Sol's result lines no longer start with emoji. A changed card replaces the one still waiting. Ask forms work again. With Bypass on, Sol's changes are made at once. Session help banners go after the banner time.
+
+## v1.91.0
+
+**Sol knows your voice, in any language.** With Only my voice on, Sol now weighs your voice against 140 other voices in over 40 languages, not against a fixed bar. Short words like "yes", and the last words of a sentence, are kept far more often, and other people's words are left out far more often. A voice that was plainly someone else, a roommate or a coworker, is remembered and never taken for yours. Your voice is learnt per language, from five sentences in Settings, Sol, or right in the chat, and in a language it was never learnt in, anyone is heard. Speech is recognised in the app's language.
+
+**Hey Sol answers the first time.** Room noise and other people's talk no longer make Hey Sol ignore you for half a minute, so a quick "Hey Sol" is heard the first time, not only a careful one. It reads far less of a talking room, at about a third of the energy per read, and its microphone tries again by itself if it fails after a wake.
+
+**Only you take a question back.** If you carry on talking while Sol thinks, your question is taken back and sent again whole, as before, but only for your voice: someone else talking no longer takes it back, and a question taken back always gets its answer instead of thinking forever. Other people's voices no longer cut Sol off. A spoken yes or no to Sol's changes is said back at once, and a failed request is said aloud. Closing voice mode just as Hey Sol starts listening no longer quits Meridian.
+
+**Pomodoro, redesigned.** The task reads as the page title, the run is a dial of its work and break pieces with the end time in the middle, and Work, Break and Cycles are three tiles. Break can be None, the last cycle ends the run with no break after it, and Add cycle gives one more round, with its own focus time, while it runs. A run started from a session follows that session's name and notes and shows the notes under the ring.
+
+**Undo anything Sol did.** Every change Sol makes is written down, and "undo that" puts back only what it touched, keeping your own edits since. That covers tests, rotations, day templates, themes and morning notes too, and an undo can be undone. An alarm Sol sets is never taken for your wake up time.
+
+**Choose Sol's AI your way.** Settings, Sol lists API providers, Ollama and coding agents (Claude Code, Codex, Gemini CLI) apart, and any command line AI of your own can be added. opencode is offered as a free AI, downloaded from its makers and checked before it runs.
+
+**Settings only when you ask.** Sol changes a setting only when you asked for it, by a card you press. With Bypass on, at once.
+
+**Lighter on your battery.** Animations that redrew the window 120 times a second now run on Core Animation or one shared clock that stops while the window is covered. A running Pomodoro's page went from about 23 to about 1 energy impact, Sol thinking from 18 to 2, the window hidden at night from 12 to 3. Voiceprints run on the Neural Engine.
+
+**Morning check-in at once.** It is written ahead from 4 AM and opens instantly, and if it could not be written the card says why.
+
+**Small things.** A Plan's steps wrap onto new lines as you type instead of scrolling sideways. Stop in Sol's chat stays stopped until your next message. Choosing the same wallpaper photo again keeps one picture. Sol finds a language however you name it. A signed out Claude Code names the command that signs it in. White text over a wallpaper is full white.

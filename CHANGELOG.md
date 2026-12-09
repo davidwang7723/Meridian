@@ -1658,3 +1658,9 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **The wake up alarm keeps its own sound.** Changing the wake up time, yourself or through Sol, no longer changes how loud it rings. Its sound changes only in Settings, or when you ask Sol how loud it should ring, and setting it there no longer changes the sound new alarms start with.
 
 **Hey Sol, harder for others to set off.** When only a fraction of a second of what Hey Sol heard was loud, the voice is judged on all of it, and other people's voices open it far less often.
+
+## v1.91.2
+
+**Sol's buttons do what they say.** "Add to checklist" on one of Sol's ask windows now puts the item on today's list. It used to go on the day the homework was due, so nothing seemed to happen. A later day is used only when you name one, and Sol then says which day. Buttons on ask windows and Sol's notifications that pause music, run a command or a tool, or send a reply now work as they do in the chat. A button that could never work is caught when Sol makes it, so you never see a dead one.
+
+**Small things.** Finishing a plan with nothing planned no longer says "0m of work in 0 sessions".

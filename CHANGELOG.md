@@ -1664,3 +1664,9 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Sol's buttons do what they say.** "Add to checklist" on one of Sol's ask windows now puts the item on today's list. It used to go on the day the homework was due, so nothing seemed to happen. A later day is used only when you name one, and Sol then says which day. Buttons on ask windows and Sol's notifications that pause music, run a command or a tool, or send a reply now work as they do in the chat. A button that could never work is caught when Sol makes it, so you never see a dead one.
 
 **Small things.** Finishing a plan with nothing planned no longer says "0m of work in 0 sessions".
+
+## v1.91.3
+
+**Morning check-in changes in one click.** When the check-in finds something to change today, like a practice missing from your calendar, its button now makes the change right there. The check-in stays open and the button shows it is done, instead of closing and asking Sol in the chat. Something already on your calendar is never added twice.
+
+**Opening the check-in plays it.** Clicking Open on the morning check-in banner now starts reading it out, with no Play to press.

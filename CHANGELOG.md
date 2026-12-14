@@ -1670,3 +1670,9 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Morning check-in changes in one click.** When the check-in finds something to change today, like a practice missing from your calendar, its button now makes the change right there. The check-in stays open and the button shows it is done, instead of closing and asking Sol in the chat. Something already on your calendar is never added twice.
 
 **Opening the check-in plays it.** Clicking Open on the morning check-in banner now starts reading it out, with no Play to press.
+
+## v1.91.4
+
+**Planning a test listens to what you ask.** When a test's ask card opens the planning window and you answer "remind me the day before the day before", the ask card now comes back on that day so you can plan then. No review sessions are made and no alarm rings. "Ask card" always means that, and a time you name is used. Before, the review sessions Meridian had suggested were made anyway and the reminder was an alarm. Suggested review sessions are made only when you ask for review.
+
+**Small things.** "The day before the day before" counts as 2 days. A change you tell Sol while planning, like a new day for the test, is made at once instead of asked back. A test already on your calendar opens its plan when its ask card comes back.

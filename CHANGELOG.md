@@ -1676,3 +1676,7 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Planning a test listens to what you ask.** When a test's ask card opens the planning window and you answer "remind me the day before the day before", the ask card now comes back on that day so you can plan then. No review sessions are made and no alarm rings. "Ask card" always means that, and a time you name is used. Before, the review sessions Meridian had suggested were made anyway and the reminder was an alarm. Suggested review sessions are made only when you ask for review.
 
 **Small things.** "The day before the day before" counts as 2 days. A change you tell Sol while planning, like a new day for the test, is made at once instead of asked back. A test already on your calendar opens its plan when its ask card comes back.
+
+## v1.91.5
+
+**Meridian always opens the copy you installed.** An older copy of Meridian on the Mac could open instead of the installed one, from Spotlight or at a wake-up, and run with old voice mode: other people's voices cut Sol off and words went missing. It also saved your settings without the ones it did not know, so Only my voice, your voice languages and your calendars were gone even in the installed copy. Now an older copy hands over to the installed one before it reads anything, only one copy runs at a time, and wake-ups always open the installed copy.

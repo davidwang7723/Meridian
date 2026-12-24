@@ -106,6 +106,8 @@ A Pomodoro timer with presets, a notes pane for the session (formatting and time
 
 - "Hey Sol" opens it hands-free; it learns your voice from a few recordings.
 - Sol answers out loud sentence by sentence while it is still writing, so it starts almost at once.
+- It knows when you are done: a pause to think, or an "uh", is not the end of your turn, and something you add just after you finish is taken in.
+- **Only my voice**: it answers to the voice it learnt and leaves out other people's.
 - Cut in any time: your voice at the Mac pauses Sol, the room's talk does not. Echo cancellation keeps Sol from hearing itself.
 - Neural voices that run on the Mac (Pocket TTS, Supertonic, MeloTTS), each with its own volume, and listening in many languages, including Chinese shown live as you speak.
 - Say goodbye, in any words, and the window closes.
@@ -113,7 +115,13 @@ A Pomodoro timer with presets, a notes pane for the session (formatting and time
 ### Morning and night check-ins
 
 - **Morning**: Sol reads you your day the moment you stop the wake-up alarm, or offers it the first time you unlock the Mac: the weather, your first session, what is due, work planned for tasks, reminders, a summary of your email and the headlines. It pauses your music first and resumes after, with a card to read along, pause, or act on ("Plan Biology with Sol"). Ask Sol to add something to tomorrow's.
-- **Night**: go over what is left, move it all to tomorrow in one press, and set what to be reminded of in the morning.
+- **Night**: go over what is left, move it all to tomorrow in one press, and set what to be reminded of in the morning. It comes as long before bed as you need to get ready.
+
+### Siri, Shortcuts and Live Activities
+
+- **Siri instead of Sol**, if you prefer: pick one in Settings, AI. Siri and Shortcuts can then see and change sessions, tasks, reminders, alarms, the Pomodoro and the checklist.
+- **Live Activities**: the next session, a Pomodoro, Sol's voice and a ringing alarm, in the Dynamic Island on a Mac that has one or the menu bar on the others (macOS 27.3).
+- **Touch**: on a Mac with a touchscreen, swipe between days, weeks and months with a finger.
 
 ### Wallpaper, screen saver, menu bar and widgets
 
@@ -130,16 +138,19 @@ A Pomodoro timer with presets, a notes pane for the session (formatting and time
 
 ### Languages
 
-Thirty two languages: seven built in (English, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali) and twenty five more that download when picked. Sol answers in the app's language, and voice mode listens and speaks in every language that has a voice.
+Thirty-one languages: seven built in (English, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali) and twenty-four more that download when picked. Sol answers in the app's language, and voice mode listens and speaks in every language that has a voice.
 
 ### Privacy and upkeep
 
 - Your schedule, notes and chats are files in your own Library. Nothing leaves your Mac except what goes to the AI provider you pick, and with Ollama not even that.
 - Keys and sign-ins are kept in the macOS Keychain.
 - Built to sit open all day at the energy cost of an idle app.
+- A copy of your data is kept for each of the last 7 days, and a damaged file is restored from the newest good one.
 - Updates download and install from Settings, with notes on what changed.
 - A suggestion box in Settings sends ideas straight to the developer.
 
 ### Credits
 
 The Earth behind the clock on Earth Day is drawn from NASA's Blue Marble imagery (NASA Visible Earth).
+
+Sol tells voices apart with ReDimNet2 by PalabraAI (MIT licence), and hears the end of a turn with Smart Turn by Pipecat (BSD 2-Clause licence).

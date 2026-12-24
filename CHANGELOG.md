@@ -37,7 +37,7 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
   - *Pomodoro* (small) — live countdown ring with WORK/BREAK label, task name, and cycle progress; uses `Text(timerInterval:)` for a smooth per-second countdown without forcing per-second timeline reloads.
   - *Current Session* (medium) — the active schedule block ("NOW") with time range and "ends in" countdown, plus a "NEXT UP" preview of the next block.
   - *Homework & Reminders* (large) — pending reminders and assignments sorted by date, with overdue items called out in red with an "OVERDUE" badge.
-- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared `group.com.david.meridian` container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
+- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared App Group container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
 - **Widget build pipeline fixed** — `build.sh` now compiles the widget extension with `-Xlinker -e -Xlinker _NSExtensionMain` so the appex boots through Foundation's `NSExtensionMain` entry point. Without this, the system registered the widget but every chronod spawn crashed with `ExtensionFoundation` "Unrecognized extension type", so the widgets never showed up in the gallery despite the build technically succeeding.
 - **Accordion title bar** — the standard macOS title bar is replaced with a custom pop-out strip. In windowed mode the title bar is hidden entirely; hovering within 24pt of the top edge causes the window to grow upward by 28pt, revealing a Liquid Glass (`NSVisualEffectView`, `.titlebar` material) strip with the real traffic-light buttons. Moving the cursor away collapses it. Content never shifts — the SwiftUI host is pinned to a fixed baseline inside a `TitleBarContainer` so only the top edge of the window moves. In full-screen mode, standard macOS auto-hiding chrome is restored (traffic lights appear on cursor-to-ceiling as normal).
 
@@ -1680,3 +1680,35 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 ## v1.91.5
 
 **Meridian always opens the copy you installed.** An older copy of Meridian on the Mac could open instead of the installed one, from Spotlight or at a wake-up, and run with old voice mode: other people's voices cut Sol off and words went missing. It also saved your settings without the ones it did not know, so Only my voice, your voice languages and your calendars were gone even in the installed copy. Now an older copy hands over to the installed one before it reads anything, only one copy runs at a time, and wake-ups always open the installed copy.
+
+## v1.92.0
+
+**Sol knows your voice.** Only my voice has a new, much stronger voiceprint that runs on your Mac's Neural Engine. In tests on real recordings it missed the owner's voice in 2% of turns where the old one missed 14%, and a friend talking over Sol almost never stops it. It starts once you read the lines in Settings, Sol, Voice again (about 20 seconds), or by itself after a few clear turns.
+
+**Sol waits for your "uh".** Whether you are done is judged by how you sound as well as by the words, so a pause to think no longer sends half a sentence, and a finished one is still answered at once. If you remember something just after you finish, say it: the question is taken back and sent again whole. A friend who speaks up in between is left out.
+
+**Commands stay on screen in voice mode.** While Sol runs a command, voice mode keeps showing it and never goes back to listening before Sol has spoken. Every turn that ran something ends with a word about it.
+
+**Morning check-in fixed.** It could sit on "writing" and never arrive, because its request was dropped before the answer came. Email drafts and long chats had the same fault. The whole check-in, headlines included, is now in Meridian's language.
+
+**Night check-in, your way.** Choose how long you need to get ready for bed, in setup and in Settings, and the box you click on the check-in lights up. A bedtime just after midnight now rings, and one missed while the Mac slept says how much time is left.
+
+**Your data has a safety net.** One damaged entry can no longer empty a whole file. Meridian keeps a copy from each of the last 7 days and restores from the newest good one by itself.
+
+**Alarms after a crash.** If Meridian quit unexpectedly, macOS asked whether to reopen its windows, and nothing rang until someone answered. Meridian now starts straight away.
+
+**Mail and calendars.** Replies stay in their thread, and names and subjects in any language arrive as written. Being offline no longer says to reconnect Gmail. Imported calendars use Meridian's time zone and leave out all-day events, and an import that fails says why.
+
+**Siri as your assistant.** Pick Sol or Siri in Settings, AI. With Siri, Meridian's sessions, tasks, reminders, alarms, Pomodoro and checklist are there for Siri and Shortcuts, in 31 languages.
+
+**Live Activities.** The next session, a Pomodoro, Sol's voice and a ringing alarm show in the Dynamic Island on a Mac that has one, or in the menu bar. Needs macOS 27.3, with one switch in Settings.
+
+**Setup in your language.** The first page shows all 31 languages, each written in itself. Pages no longer push Continue out of the window.
+
+**Touch.** On a Mac with a touchscreen, swipe between days, weeks and months with a finger, tap to reach buttons that only showed on hover, and drag Sol's panel.
+
+**Sol gets it right more often.** Days, times, moves and "everything except" are understood in all 31 languages, on small local models too. Between midnight and 3 AM Sol asks which day "tomorrow" is. Answers that were cut off are finished, messages you send while Sol works are kept, and Sol never says a change was made when it was not. Sol also answers sooner.
+
+**Lighter and smoother.** Pages cost far less to keep open, and a week lands without a stutter.
+
+**Small things.** Closed banners can no longer block clicks, even ones that closed while the screen was off.

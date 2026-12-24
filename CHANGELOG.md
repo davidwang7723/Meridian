@@ -1712,3 +1712,10 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Lighter and smoother.** Pages cost far less to keep open, and a week lands without a stutter.
 
 **Small things.** Closed banners can no longer block clicks, even ones that closed while the screen was off.
+
+---
+
+## v1.92.1
+
+- Meridian no longer waits behind macOS's question about reopening its windows, also on the first launch after an update. The question could keep it from opening by itself for an alarm. If macOS asks all the same, Meridian answers after three seconds and opens.
+- Quitting while Sol's voice is being made no longer crashes.

@@ -37,7 +37,7 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
   - *Pomodoro* (small) — live countdown ring with WORK/BREAK label, task name, and cycle progress; uses `Text(timerInterval:)` for a smooth per-second countdown without forcing per-second timeline reloads.
   - *Current Session* (medium) — the active schedule block ("NOW") with time range and "ends in" countdown, plus a "NEXT UP" preview of the next block.
   - *Homework & Reminders* (large) — pending reminders and assignments sorted by date, with overdue items called out in red with an "OVERDUE" badge.
-- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared App Group container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
+- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared `group.com.david.meridian` container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
 - **Widget build pipeline fixed** — `build.sh` now compiles the widget extension with `-Xlinker -e -Xlinker _NSExtensionMain` so the appex boots through Foundation's `NSExtensionMain` entry point. Without this, the system registered the widget but every chronod spawn crashed with `ExtensionFoundation` "Unrecognized extension type", so the widgets never showed up in the gallery despite the build technically succeeding.
 - **Accordion title bar** — the standard macOS title bar is replaced with a custom pop-out strip. In windowed mode the title bar is hidden entirely; hovering within 24pt of the top edge causes the window to grow upward by 28pt, revealing a Liquid Glass (`NSVisualEffectView`, `.titlebar` material) strip with the real traffic-light buttons. Moving the cursor away collapses it. Content never shifts — the SwiftUI host is pinned to a fixed baseline inside a `TitleBarContainer` so only the top edge of the window moves. In full-screen mode, standard macOS auto-hiding chrome is restored (traffic lights appear on cursor-to-ceiling as normal).
 
@@ -1719,3 +1719,19 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 
 - Meridian no longer waits behind macOS's question about reopening its windows, also on the first launch after an update. The question could keep it from opening by itself for an alarm. If macOS asks all the same, Meridian answers after three seconds and opens.
 - Quitting while Sol's voice is being made no longer crashes.
+
+---
+
+## v1.92.2
+
+**Interrupting Sol works far more often.** A soft voice that is clearly yours now stops Sol, your first words after stopping it are kept, and other people talking near your Mac stop it less often.
+
+**Sol waits for you to finish.** A sound right after your last words, or a friend who starts talking as you end, no longer cuts them off or leaves your question waiting. A drawn-out "uh" still holds your turn, and a finished question is still answered at once.
+
+**Only my voice, stricter.** A friend's words after your question, or a shout over your last one, are kept out of your message far more often.
+
+**Sol carries on.** If a cough or a noise stops Sol, it goes on with its answer, or with the command it was working on. Voice mode no longer slips back to listening before Sol has answered.
+
+**Sol finishes what you asked.** When a request has two parts and one was left out, Sol goes back for it. A reminder with no time makes Sol ask for one instead of making one up. "Press Confirm" with no card there no longer happens unseen.
+
+**Turkish and Urdu.** Answering "Saturday" when Sol asks which day you mean, just after midnight, is understood.

@@ -1735,3 +1735,77 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Sol finishes what you asked.** When a request has two parts and one was left out, Sol goes back for it. A reminder with no time makes Sol ask for one instead of making one up. "Press Confirm" with no card there no longer happens unseen.
 
 **Turkish and Urdu.** Answering "Saturday" when Sol asks which day you mean, just after midnight, is understood.
+
+---
+
+## v1.93.0
+
+**What's New.** The first time you open Meridian after a big update, it shows what is new, with a moving demo of each thing made from the app itself. It comes once per update, never for a bug fix release, and Settings, Updates opens it again. This one also covers what 1.92.0 to 1.92.2 brought.
+
+**A village for December.** Holiday Season now stands over a modelled street, with its own sunrise and sunset at the hours your page turns light and dark. It snows there now and then through December, and all through Christmas Eve and Christmas Day. The North Star stands over it at night. It is there on Home, the desktop, the lock screen and the screen saver. Christmas Eve is the stable at Bethlehem, for those who keep it.
+
+**Snow that falls like snow.** Many more flakes, all small and white, swept by one wind that comes and goes and each fluttering on its own way down, so none falls straight. Every flake has its own distance. The far snow passes behind the houses and trees, and the near snow lands: on the roofs, the chimneys, the bushes, the lamps and the road, where it lies a moment and melts into the rest. Nothing falls out of the picture. The system plays it, so Meridian itself draws nothing while it falls.
+
+**Santa in 3D.** Eight reindeer gallop him over the rooftops on December 24 and 25, far off in the night: seen from the street below, veiled by the mist between, a lantern at the bow, growing smaller and lower as he flies away, and the snow falling in front of him.
+
+**The screen saver is left alone.** An update no longer ends a screen saver that is showing, which left the screen black. It waits until you are back.
+
+**Your words in voice mode.** Voice mode shows what you are saying now, whole, in every language. It could stay on the message before, or cut the text at the edge of its frame.
+
+**Voice mode says what it is doing.** It shows Thinking while a command runs between two sentences, where it used to say Speaking.
+
+**Personal notifications.** Sessions are named the way you would say them: "English 9" is announced as "English class starts in 10 minutes", and something to do reads "In 10 minutes: Wash the car". A small model on your Mac works out the day's names before the morning check-in, so nothing runs when a notification comes. It only judges the names. The sentences are Meridian's own, and your notes are never touched. It is a 347 MB download, switched on in Settings, Notifications.
+
+**Search for everything.** Command F, or the magnifying glass in the side rail, finds sessions, tasks, assessments, reminders, the checklist, countdowns, chats and settings as you type, in any language, without AI. The arrows and Return open what you find.
+
+**Look back at your week.** A new page in Schedule. Every bar is what you planned, and the solid part is what you checked off: by activity, by day, and in all. What you did not get to can be carried over into free time next week, one at a time or all at once. It takes your word first, then what it can tell from Pomodoro and finished tasks, and asks about the days it knows nothing of instead of guessing.
+
+**Storage.** Settings, AI lists every downloaded voice and model with its size, and removes it. Removing one that is in use asks first.
+
+**Only the voices you need.** Meridian downloads Sol's voice only for the languages you talk to Sol in. Opening voice mode without one shows the download, and starts it when you press the button.
+
+**Voice check.** Settings, AI, Voice walks you through trying voice mode in your own room, one thing at a time.
+
+**VoiceOver.** Buttons that are only a picture now say what they do.
+
+**Siri, only where it works.** Siri can be picked once Siri and Apple Intelligence are switched on, and the AI provider shows only for Sol. Picking one no longer hides the other, and the choice stays in place as you make it.
+
+**Lighter again.** Opening and closing the side rail takes about a twentieth of the work it did, the calendar opens and closes for almost half, and Santa and the clock hands no longer redraw the page.
+
+**A new first setup.** Setup fills the window instead of sitting on it as a card. One side is Home as it is being made: your picture or colour, your clock face and your city, each changing as you choose it. Over it the sun rises a little with every page and stands at noon on the last, which is how far along you are. The other side is one short list a page: what a thing is, and what it is set to. Pressing a value opens the rest of it on a page of its own, and Done goes back. Seventeen pages became eight, with every setting still there. An AI key typed in setup is kept on Done, without a Save of its own. Picking Bright or Onyx on a holiday sets the holiday's look aside, so the choice shows. The tour page is gone.
+
+**Setup survives a quit.** When macOS asks you to quit and reopen Meridian for a permission, setup comes back on the same page with that permission ticked. Sol has a page of its own there, and the last page says who to ask when something gives you trouble.
+
+**Sol can run the whole app.** Sol can now do what only a button could: skip one alarm, copy or clear a day or a week, save and delete templates and Pomodoro presets, rename a countdown, add a clock, mark a dose, show or hide a calendar, open any page, and show or hide the buttons that stay on top of your desktop. Only what a message is about is sent along with it, so this costs hardly any extra tokens. A command that fails goes back to Sol, which puts it right or tells you why it can't be done.
+
+**Say it any way you like.** You don't have to know what something is called. "How do I get rid of this thing on my desktop" is enough, in any of the 31 languages: Sol knows what Meridian has put on your screen, says what it is, and puts the change on a card.
+
+**Holidays never mix with your wallpaper.** A holiday's decorations and the page they stand on are one pack, on or off together in Settings, Appearance. They are never drawn over a picture of your own, and they are gone when the day is over.
+
+**Quitting under a sheet.** Meridian quits when asked to even with a sheet open.
+
+**Pill ends.** Pills no longer show small upright lines at their two ends.
+
+**Sol works your screen faster.** Computer use was rebuilt. Sol reads the screen as text first, does several steps at a time and checks each one, so it is quicker and presses the right thing more often, in Chrome and in other apps.
+
+**Every language, the same Sol.** Plain requests, days, exceptions and yes or no are understood in all 31 languages, and Sol answers in the language you wrote in.
+
+**See what Sol changed.** When Sol adds, moves, copies or removes sessions, the schedule shows it happening. Your own clicks and the settings stay quick, without extra motion.
+
+**What do you do?** Setup asks once: student, teacher, office job, shift work, self-employed, parent at home or something else. It decides the order of the morning check-in, until you arrange it yourself, and helps Sol fill your first week. Change it in Settings, General.
+
+**A short tour.** The first launch after setup tells you about each button of the side rail as the pointer reaches it, then offers Sol a request for your first week, in the words of what you do, for you to change. It comes once, and Sol can open it again when asked.
+
+**A wake time that follows your shifts.** One switch in Settings, Time. The alarm comes earlier before an early shift and later after a night one, and is the usual time on any other day. Bedtime moves with it, and nobody at work is told to go to sleep. It is on by itself only for shift work.
+
+**A check-in for late risers.** On a day that starts in the afternoon, the morning check-in is there for three hours after waking. It used to end at noon.
+
+**Every day you named.** Asked for math on Monday, Wednesday and Friday, Sol could end up adding only Friday. All of them are added now.
+
+**Gmail, reconnected.** When Google signs Meridian out, Settings, Mail says so and has a button to sign in again.
+
+**Local models run cooler.** A model on your own Mac reads about half as much for each message, and is unloaded ten minutes after the screen sleeps.
+
+**Reminders every few weeks.** They ring only on their own weeks.
+
+**Quicker buttons.** Buttons no longer jump when picked, and Settings and the AI provider page open quicker.

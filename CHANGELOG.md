@@ -1815,3 +1815,39 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Opens at the present hour.** Reminders, the week and the Tasks Timeline always open at the time it is now. When the page came in with an animation, they could open at midnight instead.
 
 **Hours in your language.** The hours beside the schedule and the Tasks Timeline are written the way your language writes them, noon and midnight included. The times in overnight suggestions, task planning and quick answers follow it too.
+
+## v1.94.0
+
+**A new voice mode.** Voice mode is now in Sol's own window, with Sol's logo in the middle and your words under it. Light rises in the logo as you speak, its rays draw in to dots that go round while it thinks, and each ray moves with Sol's voice as it answers. Below are three buttons: attach, microphone and send. A soft wooden sound says when it is listening.
+
+**Talk to Sol without waiting your turn.** Sol listens the whole time you are not muted. Add to a question while it thinks and it answers the whole of it. Cut in while it talks and it stops, and goes on from the same word if it was not you after all. Change your mind before it has acted and only the last thing you said counts.
+
+**Pictures in voice mode.** Attach a picture or a file and it goes with the next thing you say, or press Send to send it by itself. Return sends too.
+
+**Say it, and Sol writes it down.** The message box has a microphone. Your words are written as you say them, and you can change them before you send.
+
+**A bigger message box.** Sol's window is taller where you write, greets you in fifty ways, and puts a picture you paste or drop in at once.
+
+**Corrections in every language.** Tell Sol a different day or time while its card is waiting, and the card changes instead of a second one appearing.
+
+**Your week's plans.** After the first check-in of the week, Sol asks what is coming up and puts it on your calendar with you.
+
+**The week starts where yours does.** The first day of the week follows your Google or Mac calendar, or the one you pick in setup or in Settings.
+
+**Search goes to the thing itself.** Picking a result opens the session, task, reminder or setting you looked for, not only its page.
+
+**Every AI provider, checked again.** Each one was gone through against its own documentation, with its current models. When a provider refuses a request, Sol says why in plain words. OpenAI models use its newest interface.
+
+**A quicker AI provider page.** It opens without freezing, and shows each provider by its logo.
+
+**Commands from smaller models.** A command that a local model writes out in its own way is now carried out.
+
+**Look back in one place.** The page is about the week that was, without the button for planning the next.
+
+**One language throughout.** Questions Meridian asks Sol by itself are answered in the language of the app. The spoken check-in leaves room for the news, says numbers in its own language, and pauses at the ends of Chinese and Japanese sentences.
+
+**Cleaner windows.** Pages fade under the headers and footers of windows instead of meeting a line, solid buttons lost the thin outline around them, and the list in Settings has icons.
+
+**In front when you call it.** Sol's window and the check-in cards come over other apps even when Meridian started in the background.
+
+**Overlap question.** In a narrow calendar column, the card asking about a session that overlaps another puts its buttons under the words.

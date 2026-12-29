@@ -1809,3 +1809,9 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **Reminders every few weeks.** They ring only on their own weeks.
 
 **Quicker buttons.** Buttons no longer jump when picked, and Settings and the AI provider page open quicker.
+
+## v1.93.1
+
+**Opens at the present hour.** Reminders, the week and the Tasks Timeline always open at the time it is now. When the page came in with an animation, they could open at midnight instead.
+
+**Hours in your language.** The hours beside the schedule and the Tasks Timeline are written the way your language writes them, noon and midnight included. The times in overnight suggestions, task planning and quick answers follow it too.

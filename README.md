@@ -97,6 +97,7 @@ A Pomodoro timer with presets, a notes pane for the session (formatting and time
 - **Music and video**: pause, play and skip in Spotify, Music, Chrome or other apps.
 - **MCP servers**: connect your school's LMS or any MCP server by pasting a link, command or config from Claude, Cursor or VS Code. Read-only tools run without a card.
 - **Pictures and PDFs**: drop them on the chat, and models that can see get the picture itself.
+- **Dictation**: press the microphone in the message box, and change your words before you send them.
 - **In the chat**: charts, flashcards and quizzes, Reply to part of an answer, and Read aloud in Sol's voice.
 - **Themes** in any colours or mood you describe, and edits to the ones you have.
 - **Contacts**: add people from Contacts so Sol can call them.
@@ -104,11 +105,12 @@ A Pomodoro timer with presets, a notes pane for the session (formatting and time
 
 ### Voice mode
 
+- It is in Sol's own window: the logo listens, thinks and speaks, with your words under it and buttons to attach, mute and send.
 - "Hey Sol" opens it hands-free; it learns your voice from a few recordings.
 - Sol answers out loud sentence by sentence while it is still writing, so it starts almost at once.
 - It knows when you are done: a pause to think, or an "uh", is not the end of your turn, and something you add just after you finish is taken in.
 - **Only my voice**: it answers to the voice it learnt and leaves out other people's.
-- Cut in any time: your voice at the Mac pauses Sol, the room's talk does not. Echo cancellation keeps Sol from hearing itself.
+- Cut in any time, or add to your question while Sol thinks: your voice at the Mac pauses Sol, the room's talk does not. Echo cancellation keeps Sol from hearing itself.
 - Neural voices that run on the Mac (Pocket TTS, Supertonic, MeloTTS), each with its own volume, and listening in many languages, including Chinese shown live as you speak.
 - Say goodbye, in any words, and the window closes.
 

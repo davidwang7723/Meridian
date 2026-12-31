@@ -37,7 +37,7 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
   - *Pomodoro* (small) — live countdown ring with WORK/BREAK label, task name, and cycle progress; uses `Text(timerInterval:)` for a smooth per-second countdown without forcing per-second timeline reloads.
   - *Current Session* (medium) — the active schedule block ("NOW") with time range and "ends in" countdown, plus a "NEXT UP" preview of the next block.
   - *Homework & Reminders* (large) — pending reminders and assignments sorted by date, with overdue items called out in red with an "OVERDUE" badge.
-- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared `group.com.david.meridian` container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
+- **App Group snapshot pipeline** — the main app writes a `widget_snapshot.json` to the shared App Group container every second; the widget extension reads it via `WidgetSnapshotStore` and reloads its timeline at meaningful boundaries (pomodoro segment end, block end, next block start) instead of on a fixed interval.
 - **Widget build pipeline fixed** — `build.sh` now compiles the widget extension with `-Xlinker -e -Xlinker _NSExtensionMain` so the appex boots through Foundation's `NSExtensionMain` entry point. Without this, the system registered the widget but every chronod spawn crashed with `ExtensionFoundation` "Unrecognized extension type", so the widgets never showed up in the gallery despite the build technically succeeding.
 - **Accordion title bar** — the standard macOS title bar is replaced with a custom pop-out strip. In windowed mode the title bar is hidden entirely; hovering within 24pt of the top edge causes the window to grow upward by 28pt, revealing a Liquid Glass (`NSVisualEffectView`, `.titlebar` material) strip with the real traffic-light buttons. Moving the cursor away collapses it. Content never shifts — the SwiftUI host is pinned to a fixed baseline inside a `TitleBarContainer` so only the top edge of the window moves. In full-screen mode, standard macOS auto-hiding chrome is restored (traffic lights appear on cursor-to-ceiling as normal).
 
@@ -1851,3 +1851,29 @@ Version history. For an overview of what the app is, see [whatismeridian.md](wha
 **In front when you call it.** Sol's window and the check-in cards come over other apps even when Meridian started in the background.
 
 **Overlap question.** In a narrow calendar column, the card asking about a session that overlaps another puts its buttons under the words.
+
+## v1.95.0
+
+**Sol hears you better.** In voice mode and dictation, what you say is read a second time at each pause by a stronger model on your Mac, and mistakes are put right. It covers 28 languages and downloads by itself, about 500 to 650 MB, while everything goes on working without it. Nothing you say leaves your Mac.
+
+**Dictation in seven more languages.** Norwegian, Malay, Filipino, Thai, Urdu, Hebrew and Swahili.
+
+**Sol starts the music, then steps aside.** Ask for a song and Sol opens the app or the site, starts it, and makes sure it is really playing. Then it closes its own window. It leaves the same way once a call has started or a page is open for you to fill in, and stays when something is unfinished.
+
+**Sol keeps trying.** When one way does not work, Sol goes on with the next before it says it cannot. It believes you when you say something is not open.
+
+**The right person in the right app.** Tell Sol once what someone is called in an app, and it remembers. You can see and remove these names in Settings.
+
+**Much quicker local models.** A model on your Mac now reads only what is new in a chat instead of all of it at every message. Short answers that took fourteen seconds take about three.
+
+**Waiting cards change when you ask.** Say "make it 8" or "take it off", and the card on screen changes or goes, with smaller models too.
+
+**The right day on the card.** A card shows the weekday you named, also when the model wrote another.
+
+**Thinking off means off.** The thinking switch now holds for every Ollama model that can stop thinking.
+
+**Easier on your limits.** Each request to Sol is about a third shorter.
+
+**Connected servers.** Sol knows which servers you connected, and asks the one that fits by itself.
+
+**Quieter in noise.** Words from the room no longer stop Sol while it works, and closing voice mode no longer cuts the sound of what is playing.

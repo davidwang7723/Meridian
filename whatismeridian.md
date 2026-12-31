@@ -1,157 +1,191 @@
 # What Is Meridian
 
-*A macOS scheduling and productivity app.*
+*A schedule, an assistant and a clock for the Mac, in one place.*
 
 ---
 
-## What Meridian Is
+## The idea
 
-Meridian is a desktop scheduling app for macOS — built specifically for students, but useful for anyone whose week mixes recurring routines with one-off events. It lives somewhere between a calendar, a planner, a Pomodoro timer, a reminders app, a sleep tracker, and an AI assistant. Rather than asking the user to bounce between five different tools, Meridian folds all of that into one tightly integrated workspace, where the AI can read everything, edit anything, and coordinate the whole system on the user's behalf.
+Most people run their days out of five apps: a calendar, a to-do list, a reminders app, a timer and, lately, a chatbot in a browser tab. Meridian is one app that does all of it, for anyone. A day planned one session at a time, a week that repeats, or both: every session can be one-off or repeating, and you can add either by just telling its AI, Sol.
 
-At its heart, Meridian is built around a simple idea: a person's week has *patterns* (the recurring stuff — class, gym, study blocks) and a person's life has *exceptions* (the one-off stuff — a doctor's appointment, a midterm, a flight). Most calendars treat these the same way and force the user to either repeat events forever or copy-paste them manually. Meridian treats them as two distinct concepts that can be layered together, edited independently, and reasoned about by an AI — which turns out to be a much more flexible way to think about a schedule.
+Sol is the assistant built into Meridian. It can see your whole schedule, your tasks and your reminders, answer questions about them ("what's next?", "am I free Thursday afternoon?"), and change them when you ask, in your own words, typed or out loud. Everything it changes waits for your OK first. It can run on a model in the cloud or entirely on your own Mac.
 
----
-
-## The Home Screen
-
-Open Meridian and the first thing you see is a quiet, almost meditative home screen: a giant 72-point monospaced clock at the top, the name of whatever you're currently doing in your chosen accent color underneath it, and a soft countdown to the next thing on your schedule ("23 minutes until Gym"). If a Pomodoro session is running, its status sits inline — current task, work or break, time remaining, cycle number. A "NEXT UP" card previews the next block. Below the clock, a daily quote rotates from a library of more than 300 quotations — courage, success, wisdom, kindness, learning — seeded by the calendar date, so the same quote stays with you for the whole day and changes at midnight.
-
-Floating around this screen are *countdown cards* — draggable little widgets the user can scatter wherever they want on the home screen. Each card tracks the days remaining until something important: "Summer Break: 15 days left," "Finals: 6 days left." They can be dragged anywhere on the screen, but the app actively avoids covering the clock or the activity name, treating those zones as forbidden regions and gently pushing cards aside if they're dropped on top. To delete one, you drag it to a trash zone in the bottom corner, which scales up and turns red as you approach.
+Meridian is a Mac app for Apple Silicon on macOS 27. It runs from the menu bar and a main window, and it can be your desktop wallpaper and your screen saver.
 
 ---
 
-## The Schedule
+## Home
 
-The Schedule tab is the largest part of Meridian, and it has two modes — Weekly and Calendar — that share data but show it through different lenses.
+The first page is a clock, and almost nothing else. The clock sits in the middle of the window, large and thin, in the face you choose (Futura by default). Under it is what you are doing now and what comes next, with a countdown to it. If a focus session is running, its line sits there too.
 
-In **Weekly Mode**, the screen is organized around a row of day tabs (Sunday through Saturday), with today highlighted by a ring in the accent color. Selecting a day brings up its blocks, displayed as a stack of rows with start/end times in a monospaced font, the activity name, and a preview of any notes. Whichever block is currently active gets a "NOW" badge and is rendered with extra visual weight; past blocks fade to 50% opacity. Editing is fast — there's a dedicated edit button per block, but blocks can also be Shift-clicked into bulk selections and copied between days. The keyboard shortcuts feel familiar to anyone who's used a Mac: Cmd+C, Cmd+V, Delete. A floating indicator appears whenever blocks are on the clipboard, reminding you what's pending.
+Around the clock:
 
-In **Calendar Mode**, the same data is rearranged into a traditional month grid. Each day cell shows previews of up to four blocks — activity names in their assigned color, start times — with a "+X more" badge if the day is overbooked. A resizable sidebar shows the selected date, the count of blocks on it, and shortcut buttons for copying and pasting days. There's also a "Today" button to jump back to the present, and a "Plan Your Week" flow for batch operations.
+- **Second clocks.** Add other cities and their times sit beside the main clock, with how far ahead or behind they are. In a narrow window they move underneath it.
+- **Weather.** The current conditions and the day's high and low, in the bottom corner, with the date. Click it to switch between Celsius and Fahrenheit.
+- **Inbox.** A button with your unread mail count, from Gmail or the Mac's Mail app.
+- **Countdowns.** Cards you can drop anywhere on the page: "Summer break, 15 days." They keep clear of the clock.
+- **Holidays and occasions.** On a holiday a small pill names it, and some occasions bring their own touch to the page: snow, a star, fireworks. Only when the animation is specific to the day; nothing generic.
 
-That "Plan Your Week" wizard is one of Meridian's most useful features. Instead of forcing the user to add events one at a time, it opens a three-stage process: first, edit a representative week of blocks in a compact mini-editor; second, pick which upcoming weeks (grouped by month, with checkbox selection per month) should receive that week's pattern; third, confirm. Behind the scenes, Meridian then *projects* that week's blocks across the chosen weeks as actual calendar blocks. It's the difference between writing a recurring event rule and authoring a finite, editable schedule the user can adjust week by week. The wizard pairs naturally with a *templates* system — the user can save the current week as a named template ("Summer Schedule," "Exam Prep"), then reuse it later in a click.
-
-When the user edits a recurring block from within Calendar Mode, the app asks an important question: *which occurrences?* It offers three options — this single occurrence (which silently converts the recurring entry into a one-time override), this whole week's occurrences (which generates a skip-marker), or all occurrences (which edits the underlying template). It's a small decision but it's the kind of detail that separates a tool that works *with* you from a tool that requires constant cleanup.
-
-There's also a custom color palette of **32 colors** — not Apple's defaults, but a carefully chosen set including Lavender, Sage, Rust, Crimson, Turquoise, Mint, Salmon — so users can color-code activities meaningfully (all "Gym" blocks purple, all "Study" blocks blue) without their schedule looking like every other app's calendar.
-
----
-
-## Pomodoro
-
-The Pomodoro timer is a small, self-contained productivity loop inside the larger app. Setup is direct: name the task ("What are you working on?"), set work and break durations (defaulting to 25 and 5 minutes), choose the number of cycles (defaulting to 4). The app shows clear error states if the task name is blank or the durations are zero. Saved configurations can be stored as *presets* — a horizontally scrolling row of named templates ("Deep Work: 25m / 5m × 4," "Sprint: 50m / 10m × 3"). Tapping a preset starts that session immediately.
-
-Once started, the timer takes over with a circular progress ring (accent color for work, green for break) that shrinks as time counts down. The center shows the mode (WORK or BREAK), the task name, and a giant monospaced countdown. Cycle progress is displayed beneath it ("Cycle 3 of 4"). The session can be paused, resumed, or ended at any time.
-
-Where Meridian's Pomodoro shines is in the notifications. They're not generic — they're written with personality:
-
-- **At start:** "Start doing [task] now! Cycle 1/4 — Stay focused 💪"
-- **At break:** "Take a break! Cycle 1/4 done — Relax for 5 minutes 😌"
-- **5 minutes before the final work session ends:** "5 minutes left — wrap it up! ⏰"
-- **At the end of the final work session:** "Work done — pack up! 🎒"
-- **When all cycles are complete:** "All done! Congrats! 🎉🥳"
-
-The state of the Pomodoro is persisted continuously to disk, so if the user quits the app or restarts the Mac, the timer picks up right where it left off. It means the user can trust the timer, which means they're more likely to actually use it.
+The page can sit on a photograph instead of a plain colour. New installs start on a sunset.
 
 ---
 
-## Reminders, Assignments, and Countdowns
+## The schedule
 
-The Reminders and Assignments tab handles two related but distinct kinds of work: things that need to happen at a particular time (Reminders) and things that are due by a particular time (Assignments).
+The Schedule page has three views of the same days, switched from the rail on the side of the window.
 
-**Reminders** are sortable by date and support four recurrence patterns: one-time, daily, weekly, monthly. Each reminder has a checkbox that completes it (a one-second delay before deletion gives the user a chance to undo), a recurrence badge, and an "OVERDUE" tag with day count if it's past due. Recurring reminders auto-reschedule themselves once fired — the user never has to manually re-create them.
+**Calendar** is a month grid. Each day shows its sessions by colour and time, and a day that is exactly a rotation day collapses to a single strip that names its letter.
 
-**Assignments** (homework) are a sibling concept: a title, an optional subject tag, a due date, and a configurable notification time (default 18:00 the day before). The list shows only unfinished assignments, sorted by due date, with badges for OVERDUE or TODAY. Each row has a "Do this" button that primes the Pomodoro timer with the assignment as the task — a small but useful bridge between planning and doing.
+**Weekly** is the week as a timeline: seven columns, hours down the side, every session a block you can see the length of. You build the week by hand here:
 
-**Countdowns** are the third member of this family — but instead of triggering notifications, they live visually on the home screen as draggable cards. They're for the long-horizon things: trips, holidays, exams, deadlines. Their job is to be quietly visible.
+- Click an empty slot to make a one-hour session there, or drag to draw one of any length, across several days at once if you like.
+- Drag a session to move it; drag its top or bottom edge to change its length.
+- Press Esc in the middle of a drag to let go of it without changing anything.
+- Sessions never land on top of each other: Meridian refuses the overlap and says why.
 
----
+**Daily** is one day as a list, with what is on now marked.
 
-## Theming, Typography, and the Onyx Mode
+Editing a session that repeats asks which ones you mean: this one, this week's, or every one.
 
-Meridian has two visual themes: **Bright** and **Onyx**.
+### Templates
 
-Bright is a near-white interface (#F5F7FB background, white surfaces) with soft contrast and a clean, paperlike feel. Onyx is a deep dark mode (#0D0D12 background, #1A1A21 surfaces) tuned for low-light use and high text contrast. Users can lock the app to either theme, or switch on **Dynamic Mode**, which automatically transitions between them on a schedule the user defines (default: Onyx at 7 PM, Bright at 6 AM). The transition isn't a hard cut — it's a smooth 0.4-second ease-in-out animation, so the change feels intentional rather than abrupt.
+A week, or a single day, can be saved as a template ("Exam week", "Saturday") and laid over any future week or day. Plan Your Week takes a pattern and writes it across whichever weeks you pick, as real sessions you can then edit one by one, rather than as an invisible repeating rule.
 
-Layered on top of the themes is an **accent color** system: eight built-in colors (Blue, Sky, Green, Orange, Red, Purple, Pink, Teal), with the option to set any hex value via the AI chat. The accent color tints the activity name on the home screen, the active block ring, the Pomodoro work ring, and most other interactive elements.
+### Rotations
 
-The typography is carefully tuned. The clock is 72-point ultralight monospaced. Activity names are 38-point semibold. Block times are 12-point medium monospaced. There's a **font scale slider** in Settings that ranges from 0.7× to 1.6× and applies globally to every text element in the app, accessible for users with vision needs or simply users who want the clock visible from across the room.
+Some schedules do not follow the days of the week: a school on A to G days, shifts that run four on and three off, a cycle of training days. Meridian runs a rotation like that directly. You set the days of the cycle and what each holds, the weekdays it runs on, and the days off, and it writes the right one onto every day. Days can be skipped, and a rotation can be pushed or pulled a day when something closes. The week view names each day's letter, and stops naming it once a day has been rewritten as something else.
 
----
+### Colours
 
-## The Menu Bar
-
-Meridian sits in the macOS menu bar as a status item. By default it shows a single inline string summarizing the current state of the app:
-
-> Current session: Study · 🍅 Pomodoro: work (22:05 left) · ⏰ Reminder: Call mom: 2h left
-
-It updates every second. The user can collapse it into a compact ⏰ icon if they want their menu bar to stay clean — on hover, a custom popover slides down with all the same information laid out vertically. The hover detection polls the mouse position at a short interval to keep CPU use low while preserving a snappy feel, and the popover stays visible as long as the cursor is in either the icon or the popover itself, even while traversing the gap between them.
-
-Right-clicking (or click-and-hold) the menu bar item opens a quick menu: Add Schedule Block, Add Reminder, Add Assignment, and — if Pomodoro is running — Pause, Resume, or End. These are the most common actions, made accessible without ever opening the main app window.
+Thirty-two colours, chosen to tell sessions apart at a glance, not the system's defaults.
 
 ---
 
-## The AI Chat
+## Tasks and look ats
 
-This is where Meridian becomes more than a scheduler. Pressing **Cmd+J** (or whichever letter the user has chosen) opens an AI chat panel — either as a sidebar inside the main window or as a floating, blurred-glass companion window. The AI sees the user's entire schedule context: the current time, day, and timezone; every recurring block; the past 30 days and all future calendar blocks; active countdowns, reminders, and pomodoro state; even the user's display preferences and unread email.
+Work comes in two kinds in Meridian.
 
-What makes it powerful is what the AI is allowed to *do*. Meridian wires up structured action calling: the assistant can respond with fenced ` ```action ``` ` blocks containing JSON, and the app interprets them as commands. The actions include:
+A **task** is something with a due date and real work behind it: a report, an essay, a client proposal, revising for a test. Meridian asks how long it will take (or estimates it from what kind of task it is), then finds free time before the due date and proposes sessions for it, spread over the days you choose. The plan is shown on a timeline for you to confirm or change. If you fall behind, it plans the rest again.
 
-- `add_block`, `edit_block`, `delete_block` — manage weekly recurring blocks
-- `add_calendar_block`, `delete_calendar_block` — manage one-off events
-- `add_weekly_to_calendar` — project a weekly pattern across a date range
-- `add_countdown`, `delete_countdown` — manage countdown cards
-- `add_reminder`, `delete_reminder` — manage reminders
-- `start_pomodoro`, `pause_pomodoro`, `resume_pomodoro`, `end_pomodoro` — control the timer
-- `add_pomodoro_note` — append a timestamped note to the Pomodoro notes panel
-- `set_display_mode`, `set_accent_color`, `set_font_scale`, `set_timezone` — adjust app settings
-- `send_email` — draft and, on confirmation, send a Gmail reply
+A **look at** is the small stuff that belongs to something already on the schedule: "bring the slides" under Monday's team meeting, "annotate pages 30 to 50" under History. It hangs off that session, with no time of its own.
 
-So the user can simply say *"plan my Monday with gym, work, and study"* and the AI will respond with three add_block actions, each of which appears in the chat as a pending confirmation card. Destructive actions (delete, edit, send email) require explicit approval via an orange "✅ Confirm" button. If more than three confirmations are pending, an "Approve All" button appears for bulk approval. This gives the user a chance to inspect every action before it takes effect — the AI suggests, but the user remains in control.
-
-Meridian supports nine AI providers — Gemini (default), OpenAI, Anthropic, DeepSeek, Grok, Mistral, Groq, Doubao, and **Ollama** for fully local models — with model selection per provider. API keys are stored locally and managed per-provider via a dedicated key entry sheet with documentation links. Because the same provider and key drive the chat, the Pomodoro notes, and the email-reply drafts, choosing a provider once applies everywhere — including a local Ollama model, which keeps every AI request on your own machine.
+The Tasks page shows both, most urgent first, and a timeline of the planned work.
 
 ---
 
-## Calendar and Email Integration
+## Reminders
 
-Meridian can import events from both **Apple Calendar** (via EventKit) and **Google Calendar** (via OAuth 2.0). Both flow through a unified three-stage import wizard: pick which events to import, edit them in a preview, and choose which weeks they should be projected onto. Apple Calendar access is read-only and respects the system's calendar permissions. Google Calendar uses a Cloudflare Worker as a token-exchange proxy so the OAuth client secret never ships inside the app; it listens on localhost:8080 for the OAuth redirect and handles refresh-token renewal automatically.
+Reminders ring at a time, once or on repeat: every day, chosen weekdays, every second or third week. Each one keeps the time zone it was made in, so "call mom at 8" still means 8 at home when you travel.
 
-Imported events become *calendar blocks* — the same one-off block type the user creates manually — so they get treated identically in the rest of the app: they show up on the home screen, in the schedule, in the AI's context, and in the menu bar.
+**Medicine** is its own kind of reminder: a course with doses per day, times, and an end date, with a check for whether a dose was taken. Medicine always rings.
 
-Meridian also connects to **Gmail**. It can read your unread inbox, surface those messages to the AI as context, and draft replies in natural language — which you review and send with a single confirmation. Nothing is sent without your explicit approval.
-
----
-
-## Sleep, Wake, and the Quiet Background Logic
-
-Meridian includes a built-in sleep schedule. The user sets a bedtime and a wake time, and the app does two things: it automatically inserts a "Sleep" block onto every day's schedule (so the schedule reflects reality), and it sends two pre-bed notifications — one 10 minutes before bedtime ("Sleep in 10 mins 🌙") and one at bedtime itself.
-
-Quietly under the hood, the app does a lot of background work. Notifications are de-duplicated so the same alert doesn't fire twice. Each notification category (Pomodoro, Sleep, Schedule, Reminder, Homework) can independently be set to *notification* style (a normal banner) or *alarm* style (a looping system sound with a modal window the user has to dismiss). Recurring reminders re-schedule themselves automatically. Yesterday's countdowns auto-expire. The Pomodoro state persists across restarts. Global hotkeys are re-registered if the user changes them. The menu bar updates every second. The dynamic theme switches at the configured times.
-
-None of this is exposed as a setting the user has to manage — it just happens. That's the design philosophy of the app: surface what the user needs to see, hide what they don't.
+The Reminders page shows today, tomorrow and later as columns over a timeline of the day.
 
 ---
 
-## Home-Screen Widgets
+## Focus
 
-Meridian ships a WidgetKit extension, so parts of the app live on the macOS desktop and in Notification Center without opening the main window. There are three widgets: the **current session** (what you're doing now and what's next), a **Pomodoro ring** that drains as the active segment counts down, and a **reminders** list. They read a shared snapshot the app writes on change, so they stay current while sipping almost no energy.
-
----
-
-## Under the Hood
-
-Meridian is a single Swift file — mostly SwiftUI, with strategic AppKit where SwiftUI falls short (the menu bar, the floating chat window, the OAuth localhost server, the global hotkey integration), plus the WidgetKit extension. It uses no third-party dependencies. Data is persisted as JSON files in Application Support — one file per entity type (schedule, calendar blocks, reminders, homework, countdowns, semesters, week templates, pomodoro presets, settings), all written atomically. There's no database, no migration layer, no ORM — just structured Codable types and a small storage manager.
-
-For performance, the app maintains an in-memory index that maps date strings to lists of calendar blocks, so date lookups are fast instead of scanning the full block list every time. Drag operations use SwiftUI's `GestureState` so they don't trigger full view re-renders. Timer-based updates run at 1-second granularity instead of continuous reactivity. These choices keep the app responsive even with thousands of blocks.
-
-The app integrates deeply with macOS frameworks: **SwiftUI** for the interface, **AppKit** for the menu bar and floating windows, **WidgetKit** for the desktop widgets, **EventKit** for Apple Calendar, **UserNotifications** for alerts and alarms, **Carbon** for global hotkeys, **URLSession** for AI-provider and Google HTTP calls, and raw **BSD sockets** for the Google OAuth localhost callback.
+The Focus page is a Pomodoro timer. Name what you are working on, set the work and break lengths and how many rounds, and start. Presets keep the combinations you use. Beside the timer is a notes pane for the session, with formatting and a timestamp button, kept with the session when it ends. The timer survives quitting the app or restarting the Mac.
 
 ---
 
-## What Meridian Is Really About
+## Notifications and alarms
 
-Step back from the feature list and a picture emerges. Meridian is, at its core, a *control surface* for a student's week. A good control surface needs more than buttons: it needs to feel quiet when there's nothing happening, alive when something is, and forgiving when the user makes a mistake. It needs to know the difference between routine and exception. It needs to make the common things easy and the destructive things deliberate. It needs to remember what the user told it.
+Every kind of notification (schedule, reminders, tasks, sleep, focus) can be a **banner** or an **alarm**, chosen per category, with how long a banner stays.
 
-The features that stand out aren't the obvious ones — they're the small ones. The way a countdown card refuses to sit on top of the clock. The way the Pomodoro timer survives a Mac restart. The way the AI's destructive actions queue up for confirmation instead of just running. The way the daily quote is seeded by the date so it doesn't change while you're reading it. The way the dynamic theme transition takes 0.4 seconds instead of switching instantly. The way the "Plan Your Week" wizard projects a single week onto twelve future weeks at once. The way the menu bar text updates every second and collapses to a single icon when you want it out of the way.
+**Banners** are Meridian's own, not the system's, so Focus modes cannot hide them. They size themselves to what they say and can carry buttons: snooze, done, listen.
 
-Meridian isn't trying to be everything to everyone. It's trying to be one student's complete operating system for their week — a place where time, plans, focus, reminders, and email all live together, where an AI can help shape that week without taking it over, and where the visual experience stays calm enough to live with all day long.
+**Alarms** are a window that stays on top of everything, on every desktop, until you answer it, and loop a real ringtone. You can use one of the system's ringtones or bring your own sound. Alarms stop by themselves after fifteen minutes.
+
+How loud they are is set per kind and per output:
+
+- **Headphones and Mac speakers** each have their own level, from 5% to 800%. The Mac's volume is raised toward it first, up to full, and the sound is amplified for whatever is left. A line under each says exactly what it will fire at right now.
+- **Interrupt** pauses whatever is playing before the alarm rings, and starts it again when you answer, only if it was the alarm that paused it.
+- **Never lowered, always put back.** Meridian never turns the volume down, and puts back whatever it raised when the sound ends.
+
+**With the lid shut.** A small background helper wakes the Mac for alarms and holds it awake while they ring, so a closed laptop still wakes you. Notifications can also arrive after Meridian has been quit.
+
+**Read notification** can say each banner out loud in Sol's voice.
+
+---
+
+## Sol
+
+Sol is the assistant built into Meridian. It opens from the top bar, a keyboard shortcut, the menu bar, or by saying "Hey Sol".
+
+**What it can do.** Sol reads your whole schedule, your tasks, look ats, reminders, rotations and countdowns, and can change any of them: "move dinner to 7", "block out Tuesday afternoon for the proposal", "I finished the report", "plan my essay", "remind me to call mom at 8 tomorrow". You can say it however it comes out; it is the quickest way into the whole app. It can also change settings, set up a rotation from a description, start a focus session, look things up on the web, read pictures and PDFs, and answer with the weather and the news.
+
+**Nothing without your OK.** Every change Sol proposes appears as a card with what it will do, and happens only when you press Confirm. Told it is wrong, Sol checks again against your records rather than agreeing.
+
+**Before the model.** Meridian reads what you type first. Plain questions it can answer itself ("what's next", "how long until lunch", "time in Tokyo") are answered instantly and offline, and plain changes are turned into a card directly. Everything else goes to Sol.
+
+**Your choice of model.** Sol runs on Gemini, Claude, OpenAI, DeepSeek, Grok, Mistral, Groq or Doubao with your own key, or entirely on your own Mac through Ollama, where nothing you say leaves the machine. Keys are kept in the macOS Keychain.
+
+**Overnight suggestions.** While you sleep, Sol looks over the coming day and may suggest a change, a clash fixed or a gap used, each with an Apply button. It suggests nothing when the day is fine.
+
+### Voice mode
+
+Sol can be talked to. Voice mode is in Sol's own window, with Sol's logo in the middle: light rises in it as you speak, dots go round while it thinks, and its rays move with its voice. You talk, Sol answers out loud, sentence by sentence while it is still writing, so it starts almost at once.
+
+- **Hey Sol** opens it hands-free. It learns your voice from a few recordings.
+- **Cut in** any time: start talking and Sol pauses. If you meant it, the turn is yours; if it was the room, Sol picks up where it stopped.
+- **Echo cancellation** keeps Sol from hearing itself through the speakers.
+- **Say goodbye**, or tell it to leave in any words, and the window closes.
+- **Hearing** happens on the Mac too. What you say is written as you say it, then read once more at each pause by a stronger model, and mistakes are put right. The same ears write for you when you dictate into the message box.
+- **Music** starts when you ask for it: Sol opens the app or the site, makes sure the song is playing, and closes its own window.
+- **Voices** are neural voices that run on the Mac: Pocket TTS for English and six European languages, Supertonic for fifteen more, Matcha for Chinese, and Kokoro as a second choice for English and Chinese. Each language's engine and voice are picked in Settings, Sol, Voice, and each engine has its own volume, with a test in every language it reads.
+
+### The morning check-in
+
+Each morning Sol can tell you your day: what is due, the first thing on your schedule and how much there is, work planned for tasks, this morning's reminders, a summary of your email, and the headlines.
+
+- **With the wake-up alarm on**, it is written five minutes before the alarm and spoken the moment you press Stop.
+- **Without an alarm**, a banner offers it the first time you unlock the Mac after your wake time, with Listen or Show Text, until your first event or noon.
+
+Either way, it pauses your music first and resumes it after. While it plays, a banner has a pause button and Show Text, which opens the whole check-in in the banner.
+
+---
+
+## Wallpaper, screen saver and menu bar
+
+**Wallpaper.** Meridian can be your desktop: the clock, the next session and the weather, drawn behind your files and windows, over your own photograph, one of Meridian's, or your Mac's wallpaper. The buttons on it still work.
+
+**Screen saver.** The same clock as a screen saver, over the wallpaper of whichever desktop you were on.
+
+**Menu bar.** Meridian's mark sits in the menu bar. Clicking it opens a card with what is on now and next, a way to create a session, and quick access to everything else.
+
+**Widgets** for the desktop and Notification Center show the day.
+
+---
+
+## Looks
+
+- **Themes** for day and night, switched by time or with the system, and themes you make yourself. New installs start on Paper by day and Ember at night.
+- **Fonts** for the clock and for the app, and a text size.
+- **Liquid Glass** over a photograph, a plain theme colour everywhere else.
+- **The window** has its own controls in a pill at the top, a rail of pages on the side that slides out on hover, and a minimum size so nothing runs out of it.
+
+---
+
+## Languages
+
+Meridian is in thirty-one languages. Seven are built in (English, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali) and twenty-four more download when picked. Sol answers in the app's language, and voice mode listens and speaks it in every language that has a voice.
+
+---
+
+## Privacy and upkeep
+
+- **Your data stays on your Mac.** Schedules, notes and chats are files in your own Library. Nothing is sent anywhere except to the AI provider you choose, and with Ollama not even that.
+- **Secrets in the Keychain.** API keys and sign-ins are kept by macOS, not in a settings file.
+- **Light on energy.** Meridian is built to sit open all day at the energy cost of an idle app.
+- **Updates itself.** New versions download and install from Settings, quietly, with notes on what changed.
+- **A suggestion box** in Settings sends ideas straight to the developer, one a day.
+
+---
+
+## Getting it
+
+Meridian is free. The latest version is always at the releases page:
+https://github.com/davidwang7723/Meridian/releases/latest
+
+Open the downloaded file, drag Meridian to Applications, and the first time, allow it under System Settings, Privacy & Security, Open Anyway. It needs macOS 26 (Tahoe) or later and an Apple Silicon Mac.
